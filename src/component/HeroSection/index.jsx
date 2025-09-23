@@ -16,9 +16,10 @@ const HeroSection = () => {
             seus imóveis sejam vistos por mais pessoas, aumentando suas
             oportunidades de negócio todos os dias.
           </p>
-          <button className="bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition">
+          <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer" className="bg-orange-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition">
            Solicitar Orçamento Gratuito
-          </button>
+          </a>
+         
         </div>
 
         {/* Imagem */}

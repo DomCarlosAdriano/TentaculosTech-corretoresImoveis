@@ -22,13 +22,13 @@ const CardsPlanos = () => {
 
       <Fade direction="up" delay={150} cascade damping={0.1} triggerOnce>
 
-        <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+        <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer" className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
           {[cardWeb, cardAds, cardBonus].map((src, i) => (
             <div key={i} className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300 ">
               <img src={src} alt={`card ${i}`} className="w-full rounded-2xl shadow-lg" />
             </div>
           ))}
-        </div>
+        </a>
       </Fade>
     </section>
   );

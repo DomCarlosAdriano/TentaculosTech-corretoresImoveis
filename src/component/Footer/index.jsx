@@ -15,24 +15,21 @@ const Footer = ({ menuOpen }) => {
         {/* Links do meio */}
         <ul className="flex gap-6 flex-wrap justify-center">
           <li>
-            <a
-              href="/"
+            <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer"
               className="text-gray-900 font-semibold hover:text-orange-500 transition-colors font-poppins"
             >
               Contato
             </a>
           </li>
           <li>
-            <a
-              href="/"
+            <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer"
               className="text-gray-900 font-semibold hover:text-orange-500 transition-colors font-poppins"
             >
               Serviços
             </a>
           </li>
           <li>
-            <a
-              href="/"
+            <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer"
               className="text-gray-900 font-semibold hover:text-orange-500 transition-colors font-poppins"
             >
               Sobre
@@ -48,14 +45,12 @@ const Footer = ({ menuOpen }) => {
           >
             <FaInstagram />
           </a>
-          <a
-            href="/"
+          <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer"
             className="text-gray-900 hover:text-orange-500 transition-colors text-2xl"
           >
             <FaEnvelope />
           </a>
-          <a
-            href="/"
+          <a  href="https://wa.me/5582991286255" target="_blank" rel="noopener noreferrer"
             className="text-gray-900 hover:text-orange-500 transition-colors text-2xl"
           >
             <FaWhatsapp />
