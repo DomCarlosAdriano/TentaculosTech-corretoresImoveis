@@ -25,7 +25,7 @@ export default function ContactSection() {
             href="https://wa.me/5582991286255" // coloque aqui o número real do WhatsApp
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-semibold px-6 py-3 rounded-full transition-transform transform hover:scale-105 font-poppins shadow-md hover:shadow-lg"
+            className="inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-transform transform hover:scale-105 font-poppins shadow-md hover:shadow-lg"
           >
             <FaWhatsapp className="text-2xl text-white" />
             Clique aqui e entre em contato
